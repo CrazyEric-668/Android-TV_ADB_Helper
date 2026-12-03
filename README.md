@@ -19,7 +19,7 @@
 
 ## 使用方法
 
-1. U 盘拷贝 `TV_ADB_Helper_v2.2.apk`，用电视文件管理器安装（允许“未知来源”）。已装旧版可直接覆盖。
+1. U 盘拷贝 `TV_ADB_Helper_v2.4.apk`，用电视文件管理器安装（允许“未知来源”）。已装旧版可直接覆盖。
 2. 遥控器上下键逐条移动，选中【★ 1. 打开系统设置】按 OK。
 3. 系统设置里翻到最底部 →【开发者选项】→ 打开【USB调试 / ADB调试】。
 4. 没有开发者选项：关于本机 → 连按版本号 7 次。
@@ -46,7 +46,7 @@ bash build.sh
 
 ## 目录结构
 
-- `TV_ADB_Helper_v2.2.apk` — 已签名、可直接安装/覆盖的 APK
+- `TV_ADB_Helper_v2.4.apk` — 已签名、可直接安装/覆盖的 APK
 - `helper.jks` — 固定签名密钥（覆盖安装的关键，请勿删除）
 - `AndroidManifest.xml` — minSdk 19 / targetSdk 23 / versionName 2.2
 - `src/com/sharp/adbhelper/MainActivity.java` — 源码
