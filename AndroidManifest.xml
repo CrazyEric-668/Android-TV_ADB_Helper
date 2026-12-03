@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sharp.adbhelper"
+    android:versionCode="13"
+    android:versionName="2.4">
+
+    <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="23" />
+
+    <application
+        android:label="工程模式助手"
+        android:allowBackup="true">
+
+        <activity
+            android:name="com.sharp.adbhelper.MainActivity"
+            android:label="工程模式助手">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
